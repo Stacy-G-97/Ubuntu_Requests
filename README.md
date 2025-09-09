@@ -61,5 +61,3 @@ This project is open for sharing and learning.
 Feel free to use, improve, and share with others (Ubuntu spirit 🌍).
 
 ---
-
-👉 Do you want me to also **package it with a `requirements.txt`** so it’s easy to set up in one command?
